@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Theme: Luxury Gold & White (No Purple) */
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Poppins", sans-serif;
+
+  --color-primary: #C6A769;
+  --color-secondary: #F5E9DA;
+  --color-accent: #FFFFFF;
+  --color-brand-text: #2C2C2C;
+  --color-highlight: #D4AF37;
+}
+
+@layer base {
+  html, body {
+    @apply font-sans text-brand-text bg-white overflow-x-hidden;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  
+  html::-webkit-scrollbar, body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.luxury-gradient {
+  background: linear-gradient(135deg, #F5E9DA 0%, #FFFFFF 100%);
+}
+
+.gold-text {
+  @apply text-primary;
+}
+
+.gold-bg {
+  @apply bg-primary text-white;
+}
+
+.section-padding {
+  @apply py-16 md:py-24 px-6 md:px-12 lg:px-24;
+}
